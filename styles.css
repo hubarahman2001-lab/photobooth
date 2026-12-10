@@ -55,3 +55,6 @@ button.mode.on{min-height:44px;}
 button.mode{min-height:44px;}
 button.sw.on{min-height:44px;}
 button.sw{min-height:44px;}
+
+/* no visible scroll bars (scrolling still works) */
+*{scrollbar-width:none}*::-webkit-scrollbar{display:none}
