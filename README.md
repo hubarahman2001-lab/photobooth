@@ -14,3 +14,6 @@ Your camera picture and photos never leave your device. Nothing is uploaded or s
 ## Copyright
 
 © 2026 Huba Rahman. All rights reserved. Do not copy, reuse or sell. See LICENSE.
+
+## Fonts
+Fonts are bundled in `fonts/` (free, SIL Open Font Licence), so the app makes no outside font requests.
