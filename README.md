@@ -1,4 +1,4 @@
-**Live link: not hosted yet.** Connect this repo to Cloudflare Pages (free) and the address goes here.
+**Live: https://hubarahman2001-lab.github.io/portfolio/play/photo-booth/**
 
 # Photo Booth
 
