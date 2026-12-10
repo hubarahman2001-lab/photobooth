@@ -58,3 +58,6 @@ button.sw{min-height:44px;}
 
 /* no visible scroll bars (scrolling still works) */
 *{scrollbar-width:none}*::-webkit-scrollbar{display:none}
+
+/* 44px tap area around the 30px dot */
+.sw{position:relative}.sw::after{content:'';position:absolute;inset:-7px}
